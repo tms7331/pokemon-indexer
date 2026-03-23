@@ -1,0 +1,31 @@
+[project]
+name = "pokemon-index-backend"
+version = "0.1.0"
+description = "FastAPI backend for the Pokemon price index proof of concept"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115.0,<1.0.0",
+  "httpx>=0.28.0,<1.0.0",
+  "python-dotenv>=1.0.1,<2.0.0",
+  "uvicorn[standard]>=0.32.0,<1.0.0",
+  "pydantic>=2.10.0,<3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0,<9.0.0",
+]
+browser = [
+  "browserbase>=1.4.0,<2.0.0",
+  "playwright>=1.50.0,<2.0.0",
+]
+
+[project.scripts]
+pokemon-index = "app.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
