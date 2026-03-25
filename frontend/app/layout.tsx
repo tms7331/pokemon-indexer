@@ -20,9 +20,9 @@ export default function RootLayout({
       <body>
         <div className="app-shell">
           <header className="topbar">
-            <div>
-              <p className="eyebrow">Pokemon Index</p>
-              <h1>Graded Pokemon Market Explorer</h1>
+            <div className="topbar-brand">
+              <div className="topbar-logo">P</div>
+              <h1>Pokemon Index</h1>
             </div>
             <nav className="topnav">
               <Link href="/">Dashboard</Link>

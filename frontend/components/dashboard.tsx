@@ -60,9 +60,9 @@ function TradeHistoryChart({ trades }: { trades: TradePoint[] }) {
       </div>
       <svg viewBox="0 0 560 180" className="chart-svg" role="img" aria-label="Historical trade chart">
         <defs>
-          <linearGradient id="trade-line" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#ff7a18" />
-            <stop offset="100%" stopColor="#ffbf69" />
+          <linearGradient id="trade-line" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stopColor="#e63946" />
+            <stop offset="100%" stopColor="#ff6b7a" />
           </linearGradient>
         </defs>
         <polyline
